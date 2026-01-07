@@ -10,9 +10,3 @@ function Button({ name, onButtonClick }) {
 
 export default Button;
 
-// props = {
-//  name:
-//  onButtonClick:
-// }
-
-// {name, onButtonClick} = props

@@ -1,0 +1,13 @@
+.feedback {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+  
+  .feedback-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
